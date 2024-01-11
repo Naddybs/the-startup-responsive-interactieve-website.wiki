@@ -17,6 +17,8 @@ De webpagina voor Lifely is bedoeld om bedrijven te helpen kennis te maken met d
 
 * Introductie AI design sprint -> 
 
+
+***
 Uitleg van wat een AI design sprint is; _een gestructureerde methode voor het snel ontwikkelen en testen van AI oplossingen._
 * Procesuitleg -> 
 
