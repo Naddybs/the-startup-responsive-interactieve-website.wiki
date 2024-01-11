@@ -26,7 +26,7 @@ Stapsgewijze uitleg van het proces, inclusief ideeën genereren, prototyping en 
 Focus op mensen die nieuw zijn met AI en die via Lifely op een toegankelijke manier kennis willen maken met dit proces.
 * Visuele aspecten ->
 
-Gebruik de materialen uit de Assets-map om de pagina visueel aantrekkelijk te maken in lijn met de Lifely huisstijl.
+Gebruik de materialen uit de Assets map om de pagina visueel aantrekkelijk te maken in lijn met de Lifely huisstijl.
 
 **Algemene toon van de website**
 De website moet een eenvoudig te begrijpen en vriendelijke uitstraling hebben, waar bedrijven worden aangemoedigd om actie te ondernemen en de voordelen van AI te verkennen met de begeleiding van Lifely.
