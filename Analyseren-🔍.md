@@ -15,7 +15,9 @@ _In de analysefase van het project heb ik een gedetaileerde blik geworpen op de 
 
 De webpagina voor Lifely is bedoeld om bedrijven te helpen kennis te maken met de toepassing van kunstmatige intelligentie in hun organisatie. Met behulp van de `AI Design Sprint`, zoals uitgelegd op de website, begeleidt Lifely bedrijven stap voor stap om te begrijpen hoe AI hun bedrijfsprocessen kan veranderen. Het doel is om het voor bedrijven gemakkelijker te maken om de voordelen van AI te begrijpen en te omarmen, en Lifely biedt daarbij` begeleiding en praktische oplossingen.` De website moedigt bedrijven aan om een `gratis AI consultatie `te plannen, waarbij Lifely hen helpt bij het verkennen en implementeren van AI oplossingen voor hun specifieke behoeften.
 
-### Debriefing uitkomsten
+***
+
+### Debriefing resultaten
 
 * Introductie AI design sprint 
 
@@ -32,6 +34,8 @@ Gebruik de materialen uit de Assets map om de pagina visueel aantrekkelijk te ma
 
 **Algemene toon van de website**
 De website moet een eenvoudig te begrijpen en vriendelijke uitstraling hebben, waar bedrijven worden aangemoedigd om actie te ondernemen en de voordelen van AI te verkennen met de begeleiding van Lifely.
+
+***
 
 ### Geplande aanpak
 1. **Introductiepagina**
