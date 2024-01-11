@@ -1,0 +1,19 @@
+##  Analysefase
+
+_In de analysefase van het project heb ik een gedetaileerde blik geworpen op de eisen en doelen van de opdrachtgever. Dit omvatte een grondige evaluatie van de briefing en debriefing, waarin de opdracht duidelijk werd gedefenieerd. De huisstijl van Lifely werd ook geanalyseerd om ervoor te zorgen dat het ontwerp aansluit bij het merkidentiteit._
+
+# Project bij Lifely: Implementatie van de AI design sprintop de website
+
+Ik ben betrokken bij het implementeren van van de AI design sprint op de website. De AI design sprint is een gestructureerd proces dat bedrijven helpt bij het ontdekken van de toepasbaarheid van kunstmatige intelligentie in hun bedrijfsprocessen.
+
+### Opdrachtomschrijving 
+
+* Doel: _De focus van dit project ligt op het creëren van een webpagina die de AI design sprint effectief uitlegt aan bezoekers van de Lifely website. Het doel is om organisaties inzicht te geven in hoe ze AI kunnen benutten voor verbetering van hun bedrijfsprocessen._
+
+De webpagina voor Lifely is bedoeld om bedrijven te helpen kennis te maken met de toepassing van kunstmatige intelligentie in hun organisatie. Met behulp van de AI Design Sprint, zoals uitgelegd op de website, begeleidt Lifely bedrijven stap voor stap om te begrijpen hoe AI hun bedrijfsprocessen kan veranderen. Het doel is om het voor bedrijven gemakkelijker te maken om de voordelen van AI te begrijpen en te omarmen, en Lifely biedt daarbij begeleiding en praktische oplossingen. De website moedigt bedrijven aan om een gratis AI consultatie te plannen, waarbij Lifely hen helpt bij het verkennen en implementeren van AI oplossingen voor hun specifieke behoeften.
+
+
+
+
+
+
