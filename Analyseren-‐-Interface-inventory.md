@@ -29,3 +29,11 @@ De typografie van Lifely is zorgvuldig gekozen om een professionele uitstraling 
 ***
 ### Logo's
 <img width="660" alt="Schermafbeelding 2024-01-11 om 23 23 24" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/6ba44851-187d-4d9e-a8f9-a52a467ec1e5">
+Het Lifely logo is een sterk element in het merkidentiteit. Het bestaat uit gestileerde letters met een opvallende opmaak. Zo kan je het logo goed combineren een aanpassen aan verschillende thema's.
+
+
+***
+
+### visuele elementen - kantoor foto's en illustraties
+<img width="725" alt="Schermafbeelding 2024-01-11 om 23 29 46" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/4aadf1ac-6099-401d-a2bc-f0efcc21262c">
+
