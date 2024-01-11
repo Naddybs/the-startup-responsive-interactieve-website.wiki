@@ -16,12 +16,16 @@ De webpagina voor Lifely is bedoeld om bedrijven te helpen kennis te maken met d
 ### Debriefing uitkomsten
 
 * Introductie AI design sprint -> 
+
 Uitleg van wat een AI design sprint is; _een gestructureerde methode voor het snel ontwikkelen en testen van AI oplossingen._
 * Procesuitleg -> 
+
 Stapsgewijze uitleg van het proces, inclusief ideeën genereren, prototyping en testen.
 * Doelgroep ->
+
 Focus op mensen die nieuw zijn met AI en die via Lifely op een toegankelijke manier kennis willen maken met dit proces.
 * Visuele aspecten ->
+
 Gebruik de materialen uit de Assets-map om de pagina visueel aantrekkelijk te maken in lijn met de Lifely huisstijl.
 
 **Algemene toon van de website**
