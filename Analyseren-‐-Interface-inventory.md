@@ -19,3 +19,13 @@ Lifely heeft een minimalistische maar toch moderne kleurenpalet dat innovatie ui
 *  Het gebruik van grijs kan neutraliteit en professionaliteit suggereren. heel eenvoudig maar toch modern. 
 * De toevoeging van rood brengt energie en dynamiek in de merkidentiteit. Rood trekt heel erg de aandacht van de gebruiker en springt duidelijk naar voren. Dit is goed om belangrijke elementen te accentueren.
 
+***
+
+### Typografie
+<img width="655" alt="Schermafbeelding 2024-01-11 om 23 24 18" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/69cd412d-9f1c-439f-b67a-dde36033b568">
+
+De typografie van Lifely is zorgvuldig gekozen om een professionele uitstraling te creëren. Er wordt gebruikgemaakt van moderne en schone letterypen met strakke lijnen. Het is duidelijk leesbaar en draagt bij aan de toegankelijkheid en de uitnodigende sfeer van de website.
+
+***
+### Logo's
+<img width="660" alt="Schermafbeelding 2024-01-11 om 23 23 24" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/6ba44851-187d-4d9e-a8f9-a52a467ec1e5">
