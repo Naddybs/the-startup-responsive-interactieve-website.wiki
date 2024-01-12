@@ -9,10 +9,11 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 
 ### LoFi ontwerp
 
-> Mobile version
+<details><summary> Mobile version<summary>
 
 <img width="284" alt="Schermafbeelding 2024-01-12 om 01 45 17" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/9e7651c4-b35f-4a2c-8e4f-85cf5c2ad815">
 
+</details>
 
 > Desktop version
 
