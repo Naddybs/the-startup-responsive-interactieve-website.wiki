@@ -9,11 +9,13 @@ voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik verschi
 ### LoFi ontwerp
 
 > Mobile version
+
 > Desktop version
 
 ### HiFi ontwerp
 
 > Mobile version
+
 > Desktop version
 
 ### States and breakpoints
