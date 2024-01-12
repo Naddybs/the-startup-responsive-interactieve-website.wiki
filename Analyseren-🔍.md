@@ -27,7 +27,7 @@ Uitleg van wat een AI design sprint is; _een gestructureerde methode voor het sn
 
 Stapsgewijze uitleg van het proces, inclusief ideeën genereren, prototyping en testen.
 
-` Doelgroep`
+`Doelgroep`
 
 Focus op mensen die nieuw zijn met AI en die via Lifely op een toegankelijke manier kennis willen maken met dit proces.
 
