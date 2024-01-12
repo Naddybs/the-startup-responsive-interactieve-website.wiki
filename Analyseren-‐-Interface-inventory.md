@@ -24,7 +24,9 @@ Lifely heeft een minimalistische maar toch moderne kleurenpalet dat innovatie ui
 ### Typografie
 <img width="655" alt="Schermafbeelding 2024-01-11 om 23 24 18" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/69cd412d-9f1c-439f-b67a-dde36033b568">
 
-De typografie van Lifely is zorgvuldig gekozen om een professionele uitstraling te creëren. Er wordt gebruikgemaakt van moderne en schone letterypen met strakke lijnen. Het is duidelijk leesbaar en draagt bij aan de toegankelijkheid en de uitnodigende sfeer van de website.
+De typografie van Lifely is zorgvuldig gekozen om een professionele uitstraling te creëren. 
+* Er wordt gebruikgemaakt van moderne en schone letterypen met strakke lijnen.
+*  Het is duidelijk leesbaar en draagt bij aan de toegankelijkheid en de uitnodigende sfeer van de website.
 
 ***
 ### Logo's
@@ -39,4 +41,6 @@ Het Lifely logo is een sterk element in het merkidentiteit. Het bestaat uit gest
 
 ![lifely-model-illustratie-transparent-4500x6000](https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a115401d-0a5c-4ff1-ad86-7b105697e99b)
 
-Lifely maakt slimgebruik van kantoorfoto's en illustraties om een menselijk en dynamisch aspect aan hun merk toe te voegen. Kantoorfoto's geven een kijkje achter de schermen, waarbij ze de werkcutuur en de mensen achter lifely laten zien. Ilustraties worden ingezet om ideeën op een toegankelijke manier te presenteren.
+Lifely maakt slimgebruik van kantoorfoto's en illustraties om een menselijk en dynamisch aspect aan hun merk toe te voegen.
+*  Kantoorfoto's geven een kijkje achter de schermen, waarbij ze de werkcultuur en de mensen achter lifely laten zien. 
+* Ilustraties worden ingezet om ideeën op een toegankelijke manier te presenteren.
