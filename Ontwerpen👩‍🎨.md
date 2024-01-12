@@ -27,3 +27,8 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 > Desktop version
 
 ## Feedback -forward
+
+
+***
+
+### Toegankelijkheid
