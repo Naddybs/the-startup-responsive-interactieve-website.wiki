@@ -37,3 +37,6 @@ Het Lifely logo is een sterk element in het merkidentiteit. Het bestaat uit gest
 ### visuele elementen - kantoor foto's en illustraties
 <img width="725" alt="Schermafbeelding 2024-01-11 om 23 29 46" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/4aadf1ac-6099-401d-a2bc-f0efcc21262c">
 
+![lifely-model-illustratie-transparent-4500x6000](https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a115401d-0a5c-4ff1-ad86-7b105697e99b)
+
+Lifely maakt slimgebruik van kantoorfoto's en illustraties om een menselijk en dynamisch aspect aan hun merk toe te voegen. Kantoorfoto's geven een kijkje achter de schermen, waarbij ze de werkcutuur en de mensen achter lifely laten zien. Ilustraties worden ingezet om ideeën op een toegankelijke manier te presenteren.
