@@ -25,3 +25,5 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 
 > Mobile version
 > Desktop version
+
+## Feedback -forward
