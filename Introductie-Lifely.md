@@ -1,4 +1,7 @@
-# Welcome to the the-startup-responsive-interactieve-website wiki!
+# innovatiebureau in technologische vooruitgang
+
+***
+
 
 Lifely is een innovatief bureau dat organisaties ondersteunt bij het zetten van de juiste technologische stappen. Lifely helpt bedrijven om slimme en nieuwe ideeën te bedenken en te gebruiken om hun processen, producten of diensten te verbeteren, vooral als het gaat om technologie. Dit project richt zich op het implementeren van de `AI design sprint` op de website van Lifely om organisaties te helpen begrijpen hoe kunstmatige intelligentie (AI) hun bedrijfsprocessen kan stimuleren.
 
