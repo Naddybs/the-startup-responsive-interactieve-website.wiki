@@ -40,9 +40,6 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 <img width="595" alt="Schermafbeelding 2024-01-12 om 02 04 28" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/40daa4ad-abb5-4c71-95c6-8f916244bf27">
 
 
-
-
-
 </details>
 
 
@@ -65,8 +62,6 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 
 </details>
 
-### States and breakpoints
-
 ### Breakdown schetsen
 
 <details><summary> Mobile version</summary>
@@ -84,6 +79,15 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 <img width="300" alt="Schermafbeelding 2024-01-12 om 01 46 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/aa372080-db9b-4f89-b4ce-3722f9402182">
 
 </details>
+
+***
+
+
+### States and breakpoints
+
+
+***
+
 
 ## Feedback -forward
 
