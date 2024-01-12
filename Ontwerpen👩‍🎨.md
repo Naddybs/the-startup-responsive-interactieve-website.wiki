@@ -25,7 +25,24 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 ### HiFi ontwerp
 
 <details><summary> Mobile version</summary>
-.
+<img width="601" alt="Schermafbeelding 2024-01-12 om 02 02 57" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/c6efea16-f870-4cf6-b432-8c3a288519ee">
+
+<img width="604" alt="Schermafbeelding 2024-01-12 om 02 03 14" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/c11a554c-b909-4ee2-9834-601ec27727dc">
+
+<img width="601" alt="Schermafbeelding 2024-01-12 om 02 03 32" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/8db7cb75-fba4-4ad3-88c1-829358fddf38">
+
+<img width="602" alt="Schermafbeelding 2024-01-12 om 02 03 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/22932ea5-d4ce-4e7f-bc57-18a092162429">
+
+<img width="597" alt="Schermafbeelding 2024-01-12 om 02 04 00" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/c11a192d-5ba3-415f-930b-68f820557318">
+
+<img width="600" alt="Schermafbeelding 2024-01-12 om 02 04 13" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/15b280bb-b1d8-4d90-8218-dc26a1d50621">
+
+<img width="595" alt="Schermafbeelding 2024-01-12 om 02 04 28" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/40daa4ad-abb5-4c71-95c6-8f916244bf27">
+
+
+
+
+
 </details>
 
 
