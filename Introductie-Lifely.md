@@ -1,4 +1,4 @@
-# innovatiebureau in technologische vooruitgang
+# Innovatiebureau in technologische vooruitgang
 
 ***
 
