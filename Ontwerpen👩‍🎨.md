@@ -29,9 +29,10 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 </details>
 
 
-<de
+<details><summary> Desktop version</summary>
+
 <img width="600" alt="Schermafbeelding 2024-01-12 om 01 54 59" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/d384a573-f87a-47f0-89c6-919ffd137d7f">
-tails><summary> Desktop version</summary>
+
 
 <img width="600" alt="Schermafbeelding 2024-01-12 om 01 55 36" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/1e2555a8-6e22-4e71-9bb9-ad7e9d341465">
 
