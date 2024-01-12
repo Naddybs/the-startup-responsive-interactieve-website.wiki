@@ -4,7 +4,21 @@ voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik verschi
 
 
 ***
-#  Ontwerpbenadering - Lifely's AI designsprint introduction
+#  Ontwerpbenadering versie 1
 
+### LoFi ontwerp
 
+> Mobile version
+> Desktop version
 
+### HiFi ontwerp
+
+> Mobile version
+> Desktop version
+
+### States and breakpoints
+
+### Breakdown schetsen
+
+> Mobile version
+> Desktop version
