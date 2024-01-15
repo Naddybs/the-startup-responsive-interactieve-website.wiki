@@ -83,7 +83,9 @@ _Voor de ontwerpfase hanteer ik een gestructureerde benadering waarbij ik versch
 ***
 
 
-### States and breakpoints
+### Wireflow states
+
+<img width="997" alt="Schermafbeelding 2024-01-15 om 11 14 28" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/bbe04e28-9013-422d-bf38-a08c4ef44302">
 
 
 ***
