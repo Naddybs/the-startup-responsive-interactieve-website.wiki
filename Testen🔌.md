@@ -31,6 +31,31 @@ _reflectie feedbackvragen_
 * `Navigatie:` Kan beter, help de gebruiker beter te begrijpen hoe die stapsgewijs verder moet navigeren om de hele info mee te krijgen
 *` Samenhang:` Hierarchie van 2 sections omwisselen, de ene is belangrijker en zou de gebruiker sneller moeten vinden.
 
+`Marwa (tweedejaars):`
+* Het hoofddoel van de site is dat je een gratis afspraak kan inplannen om meer te leren over AI desing sprints, en hieruit verder beslissen met lifely hoe verder. Ook is het duidelijk dat de webpagina informatie bevat over een AI design sprint, hoe het werkt en hoe je het kan toepassen in je bedrijf.
+* Qua layout, kleine details veranderen zoals link kleuren consistent maken in verhouding tot de huisstijl van je pagina. Ook is het beter om interacties toe te voegen zodat het lezen leuker wordt gemaakt.
+* Het is niet te veel informatie, ziet er goed uit. Alhoewel ik niet het idee had dat je op het einde kon scrollen om meerdere articles te zien. Maak dit duidelijker.
+* Navigatie zou ik anders maken, lifely heeft het best onoverzichtelijk met een burgermenu en het gehele nummer ernaast. Probeer dit overzichtelijker en simpeler te maken. Suggereer dit bij lifely zelf.
+
+_Reflectie feedbackvragen_
+`Hoofddoel:` Duidelijk, overzichtelijk
+`Navigatie:` Beter structureren, belangrijkste zaken laten zien.
+`Samenhang:` Kleine details bewerken, behoudt consistentie in je layout en let op het verduidelijken van het doel van interacties.
+
+`Inez (eerstejaars):`
+* Hoofddoel is duidelijk, je wil als gebruiker werken met AI, dit toepassen op je bedrijf en hier meer kennis over op doen.
+* De randen van knoppen mogen wat ronder aangezien dit je layout dan consistenter houdt.
+* De informatie overlapt goed met elkaar, en je weet hoe je moet navigeren naar het inplannen van een afspraak ook al werkt je button nog niet.
+
+_Reflectie feedbackvragen_
+`Hoofddoel:` Duidelijk, overzichtelijk
+`Navigatie:` Overzichtelijk, laat interactie werken om dit nog beter te doen.
+`Samenhang:` Kleine details bewerken, behoudt consistentie in je layout 
+
+***
+
+
+
 
 
 
