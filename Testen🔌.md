@@ -4,13 +4,13 @@ Gebruikerstesten zijn tijdens het bouwen van je website van cruciaal belang. Dez
 
 ***
 ### Scenario voor de usertest:
-_Doel van de test:_
+`_Doel van de test:_`
 Het hoofddoel van deze usertests is om de gebruiker te laten interacten met mijn webpagina. Te kijken of mijn eindresultaat goed genoeg is voor de gebruiker om inzicht te krijgen over het hoofddoel van de webpagina, en tot slot te beoordelen of mijn webpagina goed te navigeren is.
 
-_Scenario_
+`_Scenario_`
 Je bent nieuwschierig naar specifieke toepassingen van AI in het bedrijfsleven, maar je hebt niet zoveel kennis hierover en weet niet waar je moet beginnen. Graag zou je hier meer over willen weten.
 
-_Feedback vragen_
+`_Feedback vragen_`
 * Heb je het hoofddoel van de website kunnen vaststellen?
 * Is het gelukt om actie te kunnen nemen en was het makkelijk te navigeren?
 * Snap je waar elk deel over gaat, en vind je het op elkaar aansluiten, waardoor er een consistente en begrijpelijke gebruikservaring wordt geboden?
