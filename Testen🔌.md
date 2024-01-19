@@ -38,9 +38,9 @@ _reflectie feedbackvragen_
 * Navigatie zou ik anders maken, lifely heeft het best onoverzichtelijk met een burgermenu en het gehele nummer ernaast. Probeer dit overzichtelijker en simpeler te maken. Suggereer dit bij lifely zelf.
 
 _Reflectie feedbackvragen_
-`Hoofddoel:` Duidelijk, overzichtelijk
-`Navigatie:` Beter structureren, belangrijkste zaken laten zien.
-`Samenhang:` Kleine details bewerken, behoudt consistentie in je layout en let op het verduidelijken van het doel van interacties.
+`Hoofddoel:`  Duidelijk, overzichtelijk
+`Navigatie:`  Beter structureren, belangrijkste zaken laten zien.
+`Samenhang:`  Kleine details bewerken, behoudt consistentie in je layout en let op het verduidelijken van het doel van interacties.
 
 `Inez (eerstejaars):`
 * Hoofddoel is duidelijk, je wil als gebruiker werken met AI, dit toepassen op je bedrijf en hier meer kennis over op doen.
@@ -49,9 +49,9 @@ _Reflectie feedbackvragen_
 
 _Reflectie feedbackvragen_
 
-`Hoofddoel:` Duidelijk, overzichtelijk
-`Navigatie:` Overzichtelijk, laat interactie werken om dit nog beter te doen.
-`Samenhang:` Kleine details bewerken, behoudt consistentie in je layout 
+`Hoofddoel:`  Duidelijk, overzichtelijk
+`Navigatie:`  Overzichtelijk, laat interactie werken om dit nog beter te doen.
+`Samenhang:`  Kleine details bewerken, behoudt consistentie in je layout 
 
 ***
 
