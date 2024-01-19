@@ -37,6 +37,10 @@ _reflectie feedbackvragen_
 * Het is niet te veel informatie, ziet er goed uit. Alhoewel ik niet het idee had dat je op het einde kon scrollen om meerdere articles te zien. Maak dit duidelijker.
 * Navigatie zou ik anders maken, lifely heeft het best onoverzichtelijk met een burgermenu en het gehele nummer ernaast. Probeer dit overzichtelijker en simpeler te maken. Suggereer dit bij lifely zelf.
 
+<details><summary>Issue marwa</summary>
+<img width="622" alt="Schermafbeelding 2024-01-20 om 00 55 42" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/70de0b19-75d8-4158-9c04-d6e75719f150">
+</details>
+
 _Reflectie feedbackvragen_
 * `Hoofddoel:` Duidelijk, overzichtelijk
 * `Navigatie:` Beter structureren, belangrijkste zaken laten zien.
