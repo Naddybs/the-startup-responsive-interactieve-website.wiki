@@ -48,6 +48,7 @@ _Reflectie feedbackvragen_
 * De informatie overlapt goed met elkaar, en je weet hoe je moet navigeren naar het inplannen van een afspraak ook al werkt je button nog niet.
 
 _Reflectie feedbackvragen_
+
 `Hoofddoel:` Duidelijk, overzichtelijk
 `Navigatie:` Overzichtelijk, laat interactie werken om dit nog beter te doen.
 `Samenhang:` Kleine details bewerken, behoudt consistentie in je layout 
