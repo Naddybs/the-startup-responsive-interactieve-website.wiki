@@ -79,6 +79,7 @@ Hier ben ik achtergekomen bij het nakijken van mijn HTML via een `HTML validator
 <img width="600" alt="Schermafbeelding 2024-01-22 om 15 12 40" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a63cf1e1-3b39-450a-a8a0-99a91aaabe83">
 
 _Waarom is het van belang?_
+
 Het maakt de inhoud begrijpelijker door de juiste elementen te gebruiken met een bepaald specifiek doel dat duidelijk is zoals <header> <article> etc. Ook wordt de inhoud navigeerbaarder, door semantische elementen te gebruiken als <nav> die helpen bij het identificeren van navigatiegedeelten op je website. Daarnaast gebruiken schermlezers de semantische structuur van de HTML om de inhoud van een pagina aan gebruikers voor te lezen. Hoe beter je HTML hoe beter het wordt geïnterpreteerd en gepresenteerd aan gebruikers door de schermlezers. Het draagt tot slot ook bij aan een betere SEO, waardoor zoekmachines de inhoud beter begrijpen en indexeren.
 
 ***
