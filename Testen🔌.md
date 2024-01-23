@@ -66,7 +66,7 @@ Toegankelijkheid is een belangrijk aspect van webdesign dat ervoor zorgt dat web
 
 ***
 
-### Alt-teksten en semantische HTML
+## Alt-teksten en semantische HTML
 Een belangrijk onderdeel van toegankelijkheid op websites is het toevoegen van alternatieve teksten aan afbeeldingen. Dit is van belang voor gebruikers met visuele beperkingen. Alt-teksten verschijnen als een afbeelding niet kan worden geladen en worden voorgelezen door schermlezers, waardoor mensen met visuele beperkingen de context van afbeeldingen begrijpen.
 * Hierbij is het belangrijk om te letten op hoe je je alt teksten verwoord. Probeer het zo duidelijk, specifiek en beschrijvend mogelijk te maken, maar niet te lang. Dit is een voorbeeld van hoe ik het heb toegepast:
 <img width="760" alt="Schermafbeelding 2024-01-23 om 22 00 55" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/5630d08c-8468-48c4-afe1-21e8ddd74a81">
@@ -81,14 +81,24 @@ Hier ben ik achtergekomen bij het nakijken van mijn HTML via een `HTML validator
 
 * Het draagt tot slot ook bij aan een `betere SEO`, waardoor zoekmachines de inhoud beter begrijpen en indexeren.
 
-### Lighthouse test
+##  Lighthouse test
+<img width="600" alt="Schermafbeelding 2024-01-22 om 16 03 19" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/454f8401-2e39-46c9-bba9-1b236fd639d7">
 Een lighthouse test is een tool die wordt gebruikt om de algehele prestaties, toegankelijkheid, SEO etc van een website te beoordelen. Het stelt ons in staat om potentiele problemen te identificeren en verhelpen, zodat de gebruikservaring wordt verbeterd.
-<img width="1440" alt="Schermafbeelding 2024-01-22 om 16 03 19" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/454f8401-2e39-46c9-bba9-1b236fd639d7">
 
-`Kleurcontrast`
-<img width="1040" alt="Schermafbeelding 2024-01-22 om 16 05 48" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/13b92481-03ac-4c5e-8b2d-f721c3b0efcb">
+
+### Kleurcontrast
+<img width="600" alt="Schermafbeelding 2024-01-22 om 16 05 48" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/13b92481-03ac-4c5e-8b2d-f721c3b0efcb">
 
 Uit mijn lighthouse test resultaten is gebleken dat er op bepaalde achtergronden en knoppen geen goede kleurcontrast verhouding zat. Dit kan problemen veroorzaken voor mensen met visuele beperkingen. Dit heb ik opgelost met de color analyzer tool, waarbij ik teksten heb aangepast en verschillende kleurcombinaties heb getest voor een beter resultaat.
 
-<img width="1375" alt="Schermafbeelding 2024-01-22 om 16 38 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/cdf2b437-f793-4c26-962e-3cc8e78f38b6">
+<img width="600" alt="Schermafbeelding 2024-01-22 om 16 38 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/cdf2b437-f793-4c26-962e-3cc8e78f38b6">
+
+### Toetsenbord navigatie
+Hoewel het gebruik van de tab-toets om door linkjes en knoppen te navigeren goed werkte, is het ook belangrijk om te zorgen voor een goede navigatie tussen de verschillende secties van de pagina met het toetsenbord.
+> Dit is een feedback punt voor mezelf, ik wil hierin verbeteren en ervoor zorgen dat gebruikers in staat zijn om eenvoudig tussen secties heen te navigeren. Mogelijk op te lossen door buttons?
+
+### Screenreader test
+<img width="600" alt="Schermafbeelding 2024-01-22 om 17 55 49" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/281a9813-a555-4278-8d0a-d75bcd7fc786">
+
+
 
