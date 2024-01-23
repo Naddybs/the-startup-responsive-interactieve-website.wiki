@@ -81,8 +81,11 @@ Hier ben ik achtergekomen bij het nakijken van mijn HTML via een `HTML validator
 _Waarom is het van belang?_
 
 Het maakt de inhoud begrijpelijker door de juiste elementen te gebruiken met een bepaald specifiek doel dat duidelijk is zoals headers, articles etc. Ook wordt de inhoud navigeerbaarder, door semantische elementen te gebruiken als <nav> die helpen bij het identificeren van navigatiegedeelten op je website. Daarnaast gebruiken schermlezers de semantische structuur van de HTML om de inhoud van een pagina aan gebruikers voor te lezen. Hoe beter je HTML hoe beter het wordt geïnterpreteerd en gepresenteerd aan gebruikers door de schermlezers. Het draagt tot slot ook bij aan een betere SEO, waardoor zoekmachines de inhoud beter begrijpen en indexeren.
+<img width="644" alt="Schermafbeelding 2024-01-23 om 23 34 27" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/de5fcb09-4a5d-4c14-89d3-cf5ec60fd84f">
 
 ***
+
+
 
 ##  Lighthouse test
 <img width="600" alt="Schermafbeelding 2024-01-22 om 16 03 19" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/454f8401-2e39-46c9-bba9-1b236fd639d7">
