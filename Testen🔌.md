@@ -70,15 +70,14 @@ Toegankelijkheid is een belangrijk aspect van webdesign dat ervoor zorgt dat web
 Een belangrijk onderdeel van toegankelijkheid op websites is het toevoegen van alternatieve teksten aan afbeeldingen. Dit is van belang voor gebruikers met visuele beperkingen. Alt-teksten verschijnen als een afbeelding niet kan worden geladen en worden voorgelezen door schermlezers, waardoor mensen met visuele beperkingen de context van afbeeldingen begrijpen.
 * Hierbij is het belangrijk om te letten op hoe je je alt teksten verwoord. Probeer het zo duidelijk, specifiek en beschrijvend mogelijk te maken, maar niet te lang. 
 
-_Dit is een voorbeeld van hoe ik het heb toegepast:_
+> Dit is een voorbeeld van hoe ik het heb toegepast:
 <img width="760" alt="Schermafbeelding 2024-01-23 om 22 00 55" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/5630d08c-8468-48c4-afe1-21e8ddd74a81">
-
 
 Hier ben ik achtergekomen bij het nakijken van mijn HTML via een `HTML validator tool`. Dat is niet het enige, het is ook van cruciaal belang voor toegankelijkheid dat de `structuur van je HTML semantisch `is. Dit is omdat semantische HTML helpt bij het creëren van een `betere gebruikerservaring` voor alle gebruikers, inclusief mensen met beperkingen. 
 
 <img width="600" alt="Schermafbeelding 2024-01-22 om 15 12 40" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a63cf1e1-3b39-450a-a8a0-99a91aaabe83">
 
-_Waarom is het van belang?_
+### Waarom is het van belang?
 
 Het maakt de inhoud begrijpelijker door de juiste elementen te gebruiken met een bepaald specifiek doel dat duidelijk is zoals headers, articles etc. Ook wordt de inhoud navigeerbaarder, door semantische elementen te gebruiken als <nav> die helpen bij het identificeren van navigatiegedeelten op je website. Daarnaast gebruiken schermlezers de semantische structuur van de HTML om de inhoud van een pagina aan gebruikers voor te lezen. Hoe beter je HTML hoe beter het wordt geïnterpreteerd en gepresenteerd aan gebruikers door de schermlezers. Het draagt tot slot ook bij aan een betere SEO, waardoor zoekmachines de inhoud beter begrijpen en indexeren.
 <img width="644" alt="Schermafbeelding 2024-01-23 om 23 34 27" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/de5fcb09-4a5d-4c14-89d3-cf5ec60fd84f">
