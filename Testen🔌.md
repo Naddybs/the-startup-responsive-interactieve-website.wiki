@@ -113,5 +113,11 @@ Hoewel het gebruik van de tab-toets om door linkjes en knoppen te navigeren goed
 ### Screenreader test
 <img width="600" alt="Schermafbeelding 2024-01-22 om 17 55 49" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/281a9813-a555-4278-8d0a-d75bcd7fc786">
 
+## Lighthouse test Lifely officiele website
+
+<img width="600" alt="Schermafbeelding 2024-01-23 om 23 42 07" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/f14d2780-72c4-4d4d-ba04-60c8535b0546">
+
+<img width="600" alt="Schermafbeelding 2024-01-23 om 23 41 39" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a7a21f69-c711-4080-9141-48f20a80e76b">
+
 
 
