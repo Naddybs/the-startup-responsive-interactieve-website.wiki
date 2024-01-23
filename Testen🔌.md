@@ -91,8 +91,8 @@ Een lighthouse test is een tool die wordt gebruikt om de algehele prestaties, to
 
 
 ### Kleurcontrast
-<img width="300" alt="Schermafbeelding 2024-01-22 om 16 05 48" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/13b92481-03ac-4c5e-8b2d-f721c3b0efcb">
-<img width="300" alt="Schermafbeelding 2024-01-22 om 16 38 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/cdf2b437-f793-4c26-962e-3cc8e78f38b6">
+<img width="600" alt="Schermafbeelding 2024-01-22 om 16 05 48" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/13b92481-03ac-4c5e-8b2d-f721c3b0efcb">
+<img width="600" alt="Schermafbeelding 2024-01-22 om 16 38 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/cdf2b437-f793-4c26-962e-3cc8e78f38b6">
 
 Uit mijn lighthouse test resultaten is gebleken dat er op bepaalde achtergronden en knoppen geen goede kleurcontrast verhouding zat. Dit kan problemen veroorzaken voor mensen met visuele beperkingen. Dit heb ik opgelost met de color analyzer tool, waarbij ik teksten heb aangepast en verschillende kleurcombinaties heb getest voor een beter resultaat.
 
