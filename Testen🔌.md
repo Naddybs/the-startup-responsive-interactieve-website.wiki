@@ -76,21 +76,17 @@ _Dit is een voorbeeld van hoe ik het heb toegepast:_
 
 Hier ben ik achtergekomen bij het nakijken van mijn HTML via een `HTML validator tool`. Dat is niet het enige, het is ook van cruciaal belang voor toegankelijkheid dat de `structuur van je HTML semantisch `is. Dit is omdat semantische HTML helpt bij het creëren van een `betere gebruikerservaring` voor alle gebruikers, inclusief mensen met beperkingen. 
 
-<img width="1440" alt="Schermafbeelding 2024-01-22 om 15 12 40" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a63cf1e1-3b39-450a-a8a0-99a91aaabe83">
+<img width="600" alt="Schermafbeelding 2024-01-22 om 15 12 40" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a63cf1e1-3b39-450a-a8a0-99a91aaabe83">
 _Waarom is het van belang?_
 
-* Het maakt de inhoud begrijpelijker door de juiste elementen te gebruiken met een bepaald specifiek doel dat duidelijk is zoals <header> <article> etc. 
+Het maakt de inhoud begrijpelijker door de juiste elementen te gebruiken met een bepaald specifiek doel dat duidelijk is zoals <header> <article> etc. Ook wordt de inhoud navigeerbaarder, door semantische elementen te gebruiken als <nav> die helpen bij het identificeren van navigatiegedeelten op je website. Daarnaast gebruiken schermlezers de semantische structuur van de HTML om de inhoud van een pagina aan gebruikers voor te lezen. Hoe beter je HTML hoe beter het wordt geïnterpreteerd en gepresenteerd aan gebruikers door de schermlezers. Het draagt tot slot ook bij aan een betere SEO, waardoor zoekmachines de inhoud beter begrijpen en indexeren.
 
-* Het maakt de inhoud navigeerbaarder, door semantische elementen te gebruiken als <nav> die helpen bij het identificeren van navigatiegedeelten op je website.
-
-* Schermlezers gebruiken de semantische structuur van de HTML om de inhoud van een pagina aan gebruikers voor te lezen. Hoe beter je HTML hoe beter het wordt geintepreteerd en gepresenteerd aan gebruikers door de schermlezers.
-
-* Het draagt tot slot ook bij aan een betere SEO, waardoor zoekmachines de inhoud beter begrijpen en indexeren.
+***
 
 ##  Lighthouse test
 <img width="600" alt="Schermafbeelding 2024-01-22 om 16 03 19" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/454f8401-2e39-46c9-bba9-1b236fd639d7">
 
-Een lighthouse test is een tool die wordt gebruikt om de algehele prestaties, toegankelijkheid, SEO etc van een website te beoordelen. Het stelt ons in staat om potentiele problemen te identificeren en verhelpen, zodat de gebruikservaring wordt verbeterd.
+Een lighthouse test is een tool die wordt gebruikt om de algehele prestaties, toegankelijkheid, SEO etc van een website te beoordelen. Het stelt ons in staat om potentiele problemen te identificeren en verhelpen, zodat de gebruikservaring wordt verbeterd. 
 
 
 ### Kleurcontrast
