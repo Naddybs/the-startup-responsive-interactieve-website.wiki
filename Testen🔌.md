@@ -119,5 +119,13 @@ Hoewel het gebruik van de tab-toets om door linkjes en knoppen te navigeren goed
 
 <img width="600" alt="Schermafbeelding 2024-01-23 om 23 41 39" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a7a21f69-c711-4080-9141-48f20a80e76b">
 
+### Kleurcontrasten:
+Wat mij is opgevallen uit de lighthouse test is dat lifely's huisstijl kleuren geen goede kleurcontrasten hebben als ze gecombineerd zijn. Vooral het rode, witte en het grijze, witte. Dat is niet handig aangezien het wel kenmerkend is voor het huismerk. Misschien dat ze alternatieve kleurtinten gebruiken dat wel goed samengaat en nog overeenkomt met de kleuren die ze hebben. Als je alleen al het grijze verandert naar zwart en de teksten zwart maakt zou het heel wat verschil maken.
+
+### Labelen en buttons:
+
+Toegankelijke knoppen zorgen ervoor dat iedereen je website effectief kan gebruiken. Voor mensen die gebruik maken van schermlezers, die tekst voorlezen, zijn goed ontworpen knoppen van belang. In dit geval is de knop van Lifely gelabeld als button en weet je niet wat de inhoud is van de knop.
+
+Je kan dit verhelpen door simpelweg beschrijvende tekst te hebben op je knop. Wat nog beter is, is het gebruiken van een aria-label. Dit geeft namelijk een duidelijke beschrijving van wat de knop doet, waardoor mensen met visuele beperkingen, die gebruikmaken van screen-readers, de functionaliteit van de. knop kunnen begrijpen.
 
 
