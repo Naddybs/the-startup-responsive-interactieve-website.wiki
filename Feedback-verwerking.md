@@ -5,10 +5,13 @@ Het belangrijkste doel van het bouwen van een goede website is het verbeteren va
 ## Ontvangen feedback en aanpak
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 39 04" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/0ad3bc8c-5e52-482f-b3bf-0a61cf6e246e">
-* Het gebruiken van een lijst inplaats van een reeks aan divs. Het geeft de semantische betekenis van de inhoud beter weer, een lijst geeft namelijk aan dat de items met elkaar te maken hebben, in dit geval een opsomming. Ook is het beter voor de toegankelijheid, omdat schermlezers lijsten kunenn herkennen zodat gebruikers kunnen navigeren door de items heen. Ook is de code leesbaarder, je weet dat de items bij elkaar horen. Het is dus over het algemeen gewoon beter voor de gebruikservaring en het gebruiken van divs kan je beter vermijden.
+
+* Het gebruiken van een lijst inplaats van een reeks aan divs. Het geeft de semantische betekenis van de inhoud beter weer, een lijst geeft namelijk aan dat de items met elkaar te maken hebben, in dit geval een opsomming. Ook is het beter voor de toegankelijheid, omdat schermlezers lijsten kunenn herkennen zodat gebruikers kunnen navigeren door de items heen. Ook is de code leesbaarder, je weet dat de items bij elkaar horen. Het is dus over het algemeen gewoon beter voor de gebruikservaring en het gebruiken van divs kan je beter vermijden. Na het reflecteren op deze feedback heb ik zoals te zien is in de afbeelding aanpassingen gemaakt aan mijn code.
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 41 35" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/1e78aa19-6bcb-41c7-973d-bf523fa9e197">
+
 * 
+
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 46 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/bd136d93-c9ac-4127-9d8a-d7f06e53966e">
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 50 33" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/f7474153-bb06-4a2d-adba-ffdb3dd69721">
