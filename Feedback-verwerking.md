@@ -16,9 +16,9 @@ Het belangrijkste doel van het bouwen van een goede website is het verbeteren va
 
 * Het gebruiken van een lijst inplaats van een reeks aan divs. Het geeft de semantische betekenis van de inhoud beter weer, een lijst geeft namelijk aan dat de items met elkaar te maken hebben, in dit geval een opsomming. Ook is het beter voor de toegankelijheid, omdat schermlezers lijsten kunenn herkennen zodat gebruikers kunnen navigeren door de items heen. Ook is de code leesbaarder, je weet dat de items bij elkaar horen. Het is dus over het algemeen gewoon beter voor de gebruikservaring en het gebruiken van divs kan je beter vermijden. Na het reflecteren op deze feedback heb ik zoals te zien is in de afbeelding aanpassingen gemaakt aan mijn code.
 
-<img width="700" alt="Schermafbeelding 2024-01-24 om 01 41 35" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/1e78aa19-6bcb-41c7-973d-bf523fa9e197">
-
 ***
+
+<img width="700" alt="Schermafbeelding 2024-01-24 om 01 41 35" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/1e78aa19-6bcb-41c7-973d-bf523fa9e197">
 
 ### Positioneren button
 
@@ -60,4 +60,8 @@ Het belangrijkste doel van het bouwen van een goede website is het verbeteren va
 ***
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 57 21" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/9fd92263-29f9-4e11-8288-fb8c475d0e65">
+
+### Usertest feedback
+Zie wiki voor uitgebreide reflectie > [Wiki- usertest](https://github.com/Naddybs/the-startup-responsive-interactieve-website/wiki/Testen%F0%9F%94%8C)
+
 
