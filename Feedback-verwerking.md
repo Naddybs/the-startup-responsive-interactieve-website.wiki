@@ -3,7 +3,8 @@
 Het belangrijkste doel van het bouwen van een goede website is het verbeteren van de gebruikservaring. Dit wordt mogelijk gemaakt door het ontvangen van feedback van de mensen om me heen. In dit geval heb ik om feedback gevraagd aan medestudenten in de vorm van het inschieten van issues, en heb ik deze in acht genomen en verwerkt. Dit gaat om feedback op zowel mijn code als de algemene layout. hieronder vertel ik meer over dit proces:
 
 ## Ontvangen feedback en aanpak
-<a href="https://github.com/Naddybs/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+is%3Aclosed><summary>closed issues pagina</summary></a>
+<a href="https://github.com/Naddybs/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+is%3Aclosed>closed issues pagina</a>
+
 <img width="900" alt="Schermafbeelding 2024-01-24 om 00 44 35" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/c64b3585-4386-4f8e-881e-588a3ddf4764">
 
 
