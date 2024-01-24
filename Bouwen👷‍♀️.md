@@ -11,6 +11,11 @@
 
 * het gebruik van consistente layout, en het inspringen van de code om de structuur ervan duidelijk te maken. Dus bijvoorbeeld 2 spaties om de code leesbaar te houden.
 
+<details><summary>Voorbeeld toepassing</summary>
+<img width="600" alt="Schermafbeelding 2024-01-24 om 03 26 29" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/eb7e3834-4e65-4f7a-8e00-439314307123">
+
+</details>
+
 `Namen van classes en ID's;` 
 
 * Duidelijke en beschrijvende namen aan mijn HTML-elementen geven om de structuur van mijn pagina gemakkelijker te begrijpen. Bijvoorbeeld, de kop van mijn pagina aangeven met een 'Header'
