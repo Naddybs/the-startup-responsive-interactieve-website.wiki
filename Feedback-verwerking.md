@@ -10,7 +10,7 @@ Het belangrijkste doel van het bouwen van een goede website is het verbeteren va
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 41 35" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/1e78aa19-6bcb-41c7-973d-bf523fa9e197">
 
-* 
+* Ik heb voor deze feedback de positie van mijn call to action button veranderd. Dit is over het algemeen beter gestructureerd en ziet er beter uit. Ook is het goed om daarbij niet teveel af te wijken van de consistentie van de layout.
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 46 47" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/bd136d93-c9ac-4127-9d8a-d7f06e53966e">
 
