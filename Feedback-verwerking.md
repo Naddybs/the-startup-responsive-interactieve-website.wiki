@@ -64,4 +64,4 @@ Het belangrijkste doel van het bouwen van een goede website is het verbeteren va
 ### Usertest feedback
 Zie wiki voor uitgebreide reflectie > [Wiki- usertest](https://github.com/Naddybs/the-startup-responsive-interactieve-website/wiki/Testen%F0%9F%94%8C)
 
-
+_Verder heb ik ook gewoon positieve feedback ontvangen en ben ik hier dankbaar voor geweest_
