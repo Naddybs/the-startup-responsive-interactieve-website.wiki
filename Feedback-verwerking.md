@@ -34,5 +34,12 @@ Het belangrijkste doel van het bouwen van een goede website is het verbeteren va
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 54 38" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/ba72ad70-77f9-4667-8a55-2fa6dc830385">
 
+### Design feedback + responsiveness
+
+* Ik heb waardevolle feedback ontvangen op mijn designs en heb deze meegenomen tijdens het bouwen met als doel om de gebruikservaring te verbeteren. Ook heb ik nog moeit met responsiveness en heb ik linkjes ontvangen die mij hierbij hebben geholpen. Ik heb dit uitgeprobeerd bij een sectie in mijn website en dit is uiteindelijk wel gelukt. Ik wil dit nog toepassen op de gehele website. Hieronder de code:
+
+<img width="600" alt="Schermafbeelding 2024-01-24 om 02 34 10" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/a7f04af2-1fa0-4ec4-86aa-0edc60d1aa1f">
+
+
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 57 21" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/9fd92263-29f9-4e11-8288-fb8c475d0e65">
 
