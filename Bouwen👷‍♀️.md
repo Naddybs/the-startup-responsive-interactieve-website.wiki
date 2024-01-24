@@ -43,7 +43,7 @@
 `Comments;` 
 * Voeg commentaar toe aan de code om te verklaren/uit te leggen wat het doet. Dit helpt jou en andere om je code te begrijpen.
 <details><summary>voorbeeld toepassing</summary>
-<img width="869" alt="Schermafbeelding 2024-01-24 om 03 40 50" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/9075ece2-b7e4-4ca9-b51b-f9731e92f728">
+<img width="600" alt="Schermafbeelding 2024-01-24 om 03 40 50" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/9075ece2-b7e4-4ca9-b51b-f9731e92f728">
 
 </details>
 ***
