@@ -30,6 +30,8 @@ Het belangrijkste doel van het bouwen van een goede website is het verbeteren va
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 51 57" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/caecf7b0-9d0b-4b3d-a296-6a80f4fa34ae">
 
+> uitleg staat in afbeelding ^
+
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 54 38" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/ba72ad70-77f9-4667-8a55-2fa6dc830385">
 
 <img width="700" alt="Schermafbeelding 2024-01-24 om 01 57 21" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/9fd92263-29f9-4e11-8288-fb8c475d0e65">
