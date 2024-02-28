@@ -51,7 +51,8 @@
 De oorspronkelijke interactie die ik wilde implementeren was het scrollen naar een bepaalde sctie van de pagina via een button. Echter werd mij uitgelegd dat dit ook via een link kan met behulp van css. Ik had dit geprobeerd, alleen was de scroll animatie niet te zien. Ik heb er dur toch voor gekozen om dit met behulp van JavaScript te proberen. Het idee was dus om een Java interactie te implementeren waarmee bij het klikken op een knop een soepele scroll animatie wordt geactiveerd. Hiermee kan de gebruiker gemakkelijk navigeren naar het hoofddoel van de pagina, namelijk het inplannen van een afspraak.
 
 _Code breakdown:_
-,,,JavaScript
+
+,,, JavaScript
 // scroll to contact section (voor elke browser)
 document.querySelector('.appointment-button')
     .addEventListener('click', function() {
