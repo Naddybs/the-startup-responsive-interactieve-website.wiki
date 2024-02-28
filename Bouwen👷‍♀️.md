@@ -103,6 +103,9 @@ Herbruikbare waarden en stijlen worden centraal gedefinieerd in de root, wat zor
     --accent-red: #ff6b6b;
 }
 ```
+Hier heb ik CSS variabelen gedefinieerd binnen de :root pseudo class. Deze variabelen bevatten herbruikbare kleurwaarden die in de hele stylesheet kunnen worden gebruikt. 
+
+
 ```CSS
 .design-sprint-card{
     background-color: var(--accent-red);
@@ -111,6 +114,7 @@ Herbruikbare waarden en stijlen worden centraal gedefinieerd in de root, wat zor
     box-shadow:  0 5px 15px rgba(31, 22, 22, 0.565);
     margin: 2em;
 ```
+Hier wordtbijvoorbeeld de achtergrondkleur van de card ingesteld op de eerder gedefinieerde custom property, "--accent-red". Dit zorgt voor een consistente kleurstijl door het hele project.
 ***
 
 ### @MediaQueries
