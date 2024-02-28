@@ -1,7 +1,5 @@
 # Bouwfase versie 1
 
-
-
 ## Principes en conventies
 
 ***
@@ -46,17 +44,32 @@
 <img width="600" alt="Schermafbeelding 2024-01-24 om 03 40 50" src="https://github.com/Naddybs/the-startup-responsive-interactieve-website/assets/144009698/9075ece2-b7e4-4ca9-b51b-f9731e92f728">
 
 </details>
-***
-
-### Dont Repeat Yourself
 
 ***
 
 ### Interactie en JavaScript
+De oorspronkelijke interactie die ik wilde implementeren was het scrollen naar een bepaalde sctie van de pagina via een button. Echter werd mij uitgelegd dat dit ook via een link kan met behulp van css. Ik had dit geprobeerd, alleen was de scroll animatie niet te zien. Ik heb er dur toch voor gekozen om dit met behulp van JavaScript te proberen. Het idee was dus om een Java interactie te implementeren waarmee bij het klikken op een knop een soepele scroll animatie wordt geactiveerd. Hiermee kan de gebruiker gemakkelijk navigeren naar het hoofddoel van de pagina, namelijk het inplannen van een afspraak.
+
+_Code breakdown:_
+,,,JavaScript
+// scroll to contact section (voor elke browser)
+document.querySelector('.appointment-button')
+    .addEventListener('click', function() {
+        const contactSection = document.getElementsByClassName('contact')[0];
+        contactSection.scrollIntoView({ behavior: 'smooth' });
+    });
+,,,
+
+1. Ik heb eerst de button met de class ".appointment-button" geselecteerd.
+2. Vervolgens heb ik een eventListener toegevoegd aan de knop, die reageert op het klikken van de knop. Zodra er dus op de knop wordt geklikt wordt de interactie geactiveerd.
+3. Daarna wordt de section geselecteerd die ik wil weergeven na het klikken op de knop. De sectie wordt geselecteerd aan de hand van de class 'contact'.
+4. Tot slot zorgt de laatste regel code voor een soepele scroll animatie naar de geselecteerde section. De { behavior: 'smooth' } voegt een vloeiende overgang toe in plaats van een sprong naar de section.
+
+Ik heb hiermee een soepele overgangsanimatie kunnen bereiken door het gebruiken van Java.
 
 ***
 
-### Custom properties
+### Custom properties + DRY CSS
 
 ***
 
