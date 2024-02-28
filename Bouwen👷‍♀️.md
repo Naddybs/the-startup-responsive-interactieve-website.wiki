@@ -52,7 +52,8 @@ De oorspronkelijke interactie die ik wilde implementeren was het scrollen naar e
 
 _Code breakdown:_
 
-,,, JavaScript
+,,,JavaScript
+
 // scroll to contact section (voor elke browser)
 document.querySelector('.appointment-button')
     .addEventListener('click', function() {
