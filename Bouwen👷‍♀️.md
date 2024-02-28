@@ -103,6 +103,14 @@ Herbruikbare waarden en stijlen worden centraal gedefinieerd in de root, wat zor
     --accent-red: #ff6b6b;
 }
 ```
+```CSS
+.design-sprint-card{
+    background-color: var(--accent-red);
+    border: 3px solid var(--primary-gray20);
+    border-radius: .5em;
+    box-shadow:  0 5px 15px rgba(31, 22, 22, 0.565);
+    margin: 2em;
+```
 ***
 
 ### @MediaQueries
