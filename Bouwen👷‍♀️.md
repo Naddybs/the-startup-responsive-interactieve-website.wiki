@@ -52,7 +52,7 @@ De oorspronkelijke interactie die ik wilde implementeren was het scrollen naar e
 
 _Code breakdown:_
 
-,,,HTML
+```JavaScript
 
 // scroll to contact section (voor elke browser)
 document.querySelector('.appointment-button')
@@ -60,7 +60,7 @@ document.querySelector('.appointment-button')
         const contactSection = document.getElementsByClassName('contact')[0];
         contactSection.scrollIntoView({ behavior: 'smooth' });
     });
-,,,
+```
 
 1. Ik heb eerst de button met de class ".appointment-button" geselecteerd.
 2. Vervolgens heb ik een eventListener toegevoegd aan de knop, die reageert op het klikken van de knop. Zodra er dus op de knop wordt geklikt wordt de interactie geactiveerd.
