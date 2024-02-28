@@ -72,7 +72,37 @@ Ik heb hiermee een soepele overgangsanimatie kunnen bereiken door het gebruiken 
 ***
 
 ### Custom properties + DRY CSS
+Voor de implementatie van de code heb ik gebruik gemaakt van custom properties om de consistentie van de code te verbeteren. De code is ontworpen met behulp van fundamentele principes van het web, waarbij ik aandacht heb besteed aan de structuur en herbruikbaarheid van de code.
+Herbruikbare waarden en stijlen worden centraal gedefinieerd in de root, wat zorgt voor consistentie en het is makkelijker te onderhouden, want je kan hiermee makkelijker wijzigingen aanbrengen.
 
+```CSS
+@import url(header.css);
+@import url(main.css);
+
+@font-face {
+    font-family: "Aktiv Grotesk1";
+    src: url("../assets/Font/AktivGrotesk_Rg.ttf");
+}
+
+@font-face {
+    font-family: "Aktiv Gotesk2";
+    src: url("../assets/Font/AktivGrotesk_Bd.ttf");
+}
+
+@font-face {
+    font-family: "Aktiv Grotesk3";
+    src: url("../assets/Font/AktivGrotesk_Lt.ttf");
+}
+
+:root {
+    --background-gray: #f6f6f4;
+    --primary-gray20: #eaeae6;
+    --primary-gray50: #c6c5bd;
+    --primary-gray70: #9b9a92;
+    --primary-gray99: #3c3b34;
+    --accent-red: #ff6b6b;
+}
+```
 ***
 
 ### @MediaQueries
