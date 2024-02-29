@@ -119,5 +119,41 @@ Hier wordtbijvoorbeeld de achtergrondkleur van de card ingesteld op de eerder ge
 
 ### @MediaQueries
 
-***
+Responsiveness gaat over het maken van websites die zich aanpassen aan verschillende schermformaten, zoals die van mobiele telefoons, tablets en desktopcomputers. Het doel hierbij is om de website er op alle apparaten goed uit te laten zien en goed te laten werken, zodat mensen een goede gemakkelijke ervaring hebben, ongeacht welk apparaat ze gebruiken.
+
+Voor dit project ben ik begonnen met het bouwen van de website aan de hand van een mobiele schermformaat. Maar omdat niet alle schermen hetzelfde zijn en de content hierdoor veranderd, heb ik breakpoints toegevoegd.
+
+```CSS
+/* schermcontent tussen 600px en 768px */
+@media screen and (min-width: 601px) and (max-width: 768px) {
+    .design-sprint-steps ul li {
+        right: 18em;
+    }
+    .design-sprint-steps ul li article {
+        width: 500px;
+        padding: 2rem;
+    }
+    .design-sprint-steps ul li:nth-child(even) article {
+        left: 2.5em;
+    }
+}
+
+/* schermcontent tussen 769px en 1024px */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .design-sprint-steps ul li {
+        right: 0;
+    }
+    .design-sprint-steps ul li article {
+        width: 300px;
+    }
+    .design-sprint-steps ul li:nth-child(odd) article {
+        left: 40px;
+    }
+    .design-sprint-steps ul li:nth-child(even) article {
+        left: -375px;
+    }
+}
+```
+
+
 
