@@ -137,7 +137,12 @@ Voor dit project ben ik begonnen met het bouwen van de website aan de hand van e
         left: 2.5em;
     }
 }
+```
+In dit voorbeeld laat ik zien hoe media queries ervoor kunnen zorgen dat de website kan veranderen aan de hand van verschillende schermformaten. 
 
+1. Als het scherm tussen de 600 en 768 pixels breed is, verander dan -->
+_Verplaats sommige stappen naar rechts, maak articles breder en voeg wat ruimte toe aan bepaalde articles._
+```CSS
 /* schermcontent tussen 769px en 1024px */
 @media screen and (min-width: 769px) and (max-width: 1024px) {
     .design-sprint-steps ul li {
@@ -154,6 +159,8 @@ Voor dit project ben ik begonnen met het bouwen van de website aan de hand van e
     }
 }
 ```
+Als het scherm tussen de 769 en 1024 pixels breed is, verander dan -->
+Zet sommige stappen weer op hun plek, maak articles smaller, en verschuif specifieke articles naar links of rechts.
 
 
 
